@@ -1,0 +1,39 @@
+.container{
+    background: blue;
+    height: 100VH; 
+    width: 100%; 
+    display: flex; 
+    justify-content: space-around;
+    color: white; 
+    align-items: center;
+    flex-direction: column;
+}
+*{
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.pointer{
+    color: orange;
+}
+.mode{
+    height: 30vh; 
+    width: 30vh; 
+    border: 1px solid white; 
+    margin: 0px 4px;
+    border-radius: 8px;
+}
+.mode-container{
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+}
+.mode-list h3{
+    color: orange; 
+}
+ol{
+    display: flex;
+    flex-direction: column;
+    gap: 33px;
+}

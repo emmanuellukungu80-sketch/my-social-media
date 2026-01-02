@@ -1,0 +1,275 @@
+body {
+    font-size: 15pt;
+}
+*{
+  box-sizing: border-box; 
+  margin: 0;
+  padding: 0;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.container{
+  background: url("/Facechat/dodge/blackchallenger.jpg");
+  background-position-y:top ;
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: auto;
+  color: white;
+  display: flex;
+  justify-content: center; 
+  flex-direction: column;
+}
+.music h4:nth-child(1){
+   margin-bottom: 7px;
+}
+.container .login{
+  height: 100vh;
+  width: auto;
+  flex-direction: column;
+  display: flex; /*important plus tard*/
+  justify-content: center; 
+  align-items: center; 
+  padding: 20px;
+}
+.container .date{
+  display: none;
+}
+.container .music{
+  flex-direction: column ;
+  display: none; 
+}
+
+.container .date{
+  display: none;
+  font-size: 24px; 
+  font-weight: bold; 
+  height: 100%;
+  padding: 12px 15px;
+  align-self: center; 
+  background-position: center;
+  -webkit-background-size: cover;
+  background-size: cover;
+  justify-content: center;  
+  flex-direction: column; 
+  align-items: center; 
+  
+}
+.clock{
+  height: 100px;
+  z-index: 1; 
+  opacity: 1; 
+  width: 90%;
+  border-radius: 7px; 
+  display: flex;
+  text-align: center; 
+  align-self: center;
+  display: flex; 
+  align-items: center; 
+  position : relative; 
+  justify-content: center; 
+  z-index: 1; 
+}
+.clock::before{
+  content: '';
+  top: -20px;
+  left: -20px;
+  width: 50px;
+  height: 50px;
+  border-radius: 4px; 
+  background: transparent; 
+  position: absolute;
+}
+.clock::after{
+  content: '';
+  bottom: -20px;
+  right: -20px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%; 
+  background: deeppink;
+  position: absolute;
+}
+.greeting{
+  font-size: 15px; 
+  margin-bottom: 30px;
+  font-weight: 100; 
+}
+.day{
+  font-size: 22px; 
+}
+.music-container{
+  width: 100%;
+  height: 80%;
+  background: rgba(0, 123, 200, .1);
+  backdrop-filter: blur(80px);
+  border-radius: 6px;
+  color: white;
+}
+.menu{
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center; 
+  cursor: pointer;
+  
+}
+.bar{
+  height: 3px;
+  width: 34px;
+  background: white; 
+  position : relative; 
+  border-radius: 6px; 
+  display: block;
+  color: transparent;
+}
+.bar::before {
+  content: ''; 
+  height: 3px;
+  width: 34px;
+  background: white;
+  position: absolute;
+  border-radius: 6px;
+  display: block;
+  top: 10px;
+}
+.bar::after {
+  content: '';
+  height: 3px;
+  width: 34px;
+  background: white;
+  position: absolute;
+  border-radius: 6px;
+  display: block;
+  bottom: 10px;
+}
+.exit{
+  font-weight: bold; 
+  
+}
+.music-top{
+  display: flex;
+  align-items: center; 
+  justify-content: space-between; 
+  padding: 0 10px;
+}
+.music-top img{
+  filter: invert(100%); 
+  cursor: pointer; 
+}
+.artist-image{
+  width: 150px;
+  height: 150px; 
+  border-radius: 50%; 
+  border: 5px solid pink; 
+  margin-bottom: 12px;
+}
+.music-infos{
+  margin-top: 40px;
+  display: flex; 
+  align-items: center; 
+  justify-content: center;
+  text-align: center;
+  flex-direction: column;
+}
+.artist-song{
+  font-size: 12px;
+}
+.controller{
+  display: flex; 
+  justify-content: center; 
+  align-items: center;
+  top: 0;
+  transform: translateY(200%); 
+  height: auto;
+  margin-bottom: 12px;
+}
+.controller img{
+  filter: invert(100%); 
+  width: 134px;
+
+}
+.pause{
+  margin: 0 30px;
+  transform: scale(1.2);
+  background: pink;
+  height: 50px;
+  width: 50px;
+  display: flex; 
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+}
+.controller img{
+  width: 15px; 
+  cursor: pointer; 
+}
+.contact .container{
+  display: flex; 
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.contact .connection {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+  background: rgba(0, 23, 56, .2);
+  backdrop-filter: blur(23px);
+  border-radius: 9px;
+  height: 60vh;
+  margin-top: 33px;
+  width: 50vh;
+}
+.contact input{
+  text-align: center;
+  font-weight: 200;
+  outline: 0;
+}
+
+.contact textarea{
+  resize: none;
+  outline: 0;
+  width: 200px; 
+  height: 26px;
+  border: none;
+  box-shadow: 2px 3px 4px grey;
+  border-radius: 10px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  padding: 4px; 
+}
+.big_title_contact {
+  display: flex;
+  justify-content: space-around;
+  font-size: 23px;
+}
+
+
+h4 {
+  color: white;
+}
+#name,
+#email,
+#password{
+  width: 200px; 
+  height: 26px;
+  border: none;
+  box-shadow: 2px 3px 4px grey;
+  border-radius: 10px;
+}
+.contact button{
+  width: 200px; 
+  height: 26px;
+  border: none;
+  box-shadow: none;
+  font-weight: bold; 
+  color: white; 
+  border-radius: 10px;
+  margin-top: 23px;
+  background: orangered;
+  cursor: pointer; 
+}

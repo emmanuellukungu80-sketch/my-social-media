@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="icon" src="/Facechat/icons/delta.png">
+  <title>HTML</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="body-2">
+
+  <span class="glyphicon glyphicon-alert"></span>
+  <ion-icon name="albums"></ion-icon>
+  <!--je vais commencer par le nav-->
+  <nav class="navbar">
+    <div class="nav-left">
+      <div class="logo">
+        <img class="page_logo" src="/Facechat/icons/delta.png">
+        <h1 class="principal-title-site">odge cars</h1>
+      </div>
+      <div class="icons">
+        <ul>
+          <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.4.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2023 Fonticons, Inc. --><path d="M0 128C0 92.7 28.7 64 64 64H320c35.3 0 64 28.7 64 64V384c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V128zM559.1 99.8c10.4 5.6 16.9 16.4 16.9 28.2V384c0 11.8-6.5 22.6-16.9 28.2s-23 5-32.9-1.6l-96-64L416 337.1V320 192 174.9l14.2-9.5 96-64c9.8-6.5 22.4-7.2 32.9-1.6z"/></svg></li>
+          <li><a href="messenger.html"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.4.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2023 Fonticons, Inc. --><path d="M256.55 8C116.52 8 8 110.34 8 248.57c0 72.3 29.71 134.78 78.07 177.94 8.35 7.51 6.63 11.86 8.05 58.23A19.92 19.92 0 0 0 122 502.31c52.91-23.3 53.59-25.14 62.56-22.7C337.85 521.8 504 423.7 504 248.57 504 110.34 396.59 8 256.55 8zm149.24 185.13l-73 115.57a37.37 37.37 0 0 1-53.91 9.93l-58.08-43.47a15 15 0 0 0-18 0l-78.37 59.44c-10.46 7.93-24.16-4.6-17.11-15.67l73-115.57a37.36 37.36 0 0 1 53.91-9.93l58.06 43.46a15 15 0 0 0 18 0l78.41-59.38c10.44-7.98 24.14 4.54 17.09 15.62z"/></svg></a></li>
+          <li><img src="/Facechat/svgs/solid/bell.svg" width="15px" alt=""></li>
+        </ul>
+      </div>
+    </div>
+    <div class="nav-right">
+        <div class="search-profile">
+          <div class="search-bar">
+            <img class="search-logo" src="/Facechat/svgs/brands/creative-commons-share.svg">
+            <input type="text" placeholder="Search">
+          </div>
+          <div class="profile online" onclick="MenuSettingToggle()">
+            <img class="profile-picture"  src="/Facechat/humans/shortcut-2.jpg" />
+          </div>
+        </div>
+        <div class="menu">
+          <div class="bar">
+            -
+          </div>
+        </div>
+    </div>
+    <!-- voici le setting-menu-->
+    <div class="setting-menu" >
+      <div class="setting-menu-inner">
+        <div id="dark-btn">
+          <span></span>
+        </div>
+        <div class="user-profile">
+          <img class="image-me" src="/Facechat/humans/immanuel.JPG" alt="/Facechat/humans/immanuel.JPG">
+          <div>
+            <p>Emmanuel</p>
+            <small>tre profil <img src="/Facechat/svgs/solid/arrow-down.svg" class="down"></small>
+          </div>
+        </div>
+        <hr>
+        <div class="user-profile">
+          <img style="border-radius: 0%" src="/Facechat/svgs/solid/message.svg" alt="/Facechat/humans/immanuel.JPG">
+          <div>
+            <p>Notez notre plateforme</p>
+            <small>Aidez nous à nous améliorer <img src="/Facechat/svgs/solid/arrow-down.svg" class="down"></small>
+          </div>
+        </div>
+        <hr> 
+        <div class="setting-link">
+          <img width="25px" src="/Facechat/svgs/solid/lock.svg">
+          <a href="#">Confidentialité <img class="right" width="5px" src="/Facechat/svgs/solid/angle-right.svg"></a>
+        </div>
+        <div class="setting-link">
+          <img width="25px" src="/Facechat/svgs/solid/question.svg">
+          <a href="#">Aide <img class="right" width="5px" src="/Facechat/svgs/solid/angle-right.svg"></a>
+        </div>
+        <div class="setting-link">
+          <img width="25px" src="/Facechat/svgs/solid/display.svg">
+          <a href="#">Display <img class="right" width="5px" src="/Facechat/svgs/solid/angle-right.svg"></a>
+        </div>
+        <div class="setting-link">
+          <img width="25px" src="/Facechat/svgs/solid/key.svg">
+          <a href="#">Sécurité <img class="right" width="5px" src="/Facechat/svgs/solid/angle-right.svg"></a>
+        </div>
+        <div class="setting-link">
+          <img width="25px" src="/Facechat/svgs/solid/phone.svg">
+          <a href="#">Me contacter <img class="right" width="5px" src="/Facechat/svgs/solid/angle-right.svg"></a>
+        </div>
+      </div>
+    </div> 
+  </nav>
+  <!--je vais commencer avec la partie la plus importante ... the main part-->
+  <div class="container">
+    <div class="left-side">
+      <div class="imp-links">
+        <a href="#"><img src="/Facechat/dodge/sell-button.svg" alt="news">Car sale</a>
+        <a href="#"><img src="/Facechat/dodge/best.jpg" alt="news">Best deals</a>
+        <a href="#"><img src="/Facechat/dodge/groups.svg" alt="news">Groups</a>
+        <a href="#"><img src="/Facechat/dodge/supermarket-market-store-grocery-store.svg" alt="news">MarketPlace</a>
+        <a href="#" class="" style="color: deepink;">See more</a>
+      </div>
+      <div class="short-links">
+        <p>Raccourcis</p>
+        <a href="#"><img src="/Facechat/humans/shortcut-1.jpg" alt="news">Web Dev</a>
+        <a href="#"><img src="/Facechat/humans/shortcut-3.jpg" alt="news">Web design</a>
+        <a href="#"><img src="/Facechat/humans/shortcut-2.jpg" alt="news">Full-sack</a>
+        <a href="#"><img src="/Facechat/humans/shortcut-4.jpg" alt="news">Experts</a>
+      </div>
+    </div>
+    <div class="main-content">
+      <div class="stories-gallery">
+        <div class="story story-1">
+          <img src="/Facechat/dodge/car5.jpg" alt="">
+          <p>Ajouter une storie</p>
+        </div>
+        <div class="story story-2">
+          <img src="/Facechat/dodge/car7.jpg" alt="">
+          <p>Emma</p>
+        </div>
+        <div class="story story-3">
+          <img src="/Facechat/dodge/car8.jpg" alt="">
+          <p>Georgie</p>
+        </div>
+        <div class="story story-4">
+          <img src="/Facechat/dodge/car9.jpg" alt="">
+          <p>Victor</p>
+        </div>
+        <div class="story story-5">
+          <img style="background: white;" src="/Facechat/humans/avatar.PNG" alt="">
+          <p>Axel</p>
+        </div>
+        <div class="story story-6">
+          <img src="/Facechat/humans/robot.jpg" alt="">
+          <p>Bot</p>
+        </div>
+      </div>
+      
+      <div class="write-text-container">
+        <div class="user-profile">
+          <img src="/Facechat/humans/victor.jpg" alt="/Facechat/humans/immanuel.JPG">
+         <div>
+          <p>Emmanuel Lukungu</p>
+          <small>Public</small>
+         </div>
+        </div>
+        <div class="write-text-container">
+          <textarea cols="3" placeholder="What's on your mind ? "></textarea>
+          <div class="post-links">
+            <a href="#">Videos</a>
+            <a href="#">mood</a>
+            <a href="#">pics</a>
+          </div>
+        </div>
+      </div>
+      <div class="pub-container">
+       <div class="head">
+        <div class="user-profile">
+          <img src="/Facechat/humans/mc.jpg" alt="/Facechat/humans/immanuel.JPG">
+          <div>
+            <p>Red Dodge Car <span class="official">✓</span></p>
+            <span>28/04/2005, 13:45</span>
+          </div>
+         </div>
+        <div class="more">
+          ...
+         <ul class="more-content">
+          <li>Like.</li>
+          <hr>
+          <li>Open the profile.</li>
+          <hr>
+          <li>Share.</li>
+        </ul> 
+        </div>
+        </div>
+        <p class="post-text">Hello guys this is the <strong>Red dodge C67</strong> ></p>
+        <img class="pub-container-image" src="/Facechat/dodge/car1.jpg">
+        <div class="post-row">
+          <div class="activity-icons">
+            <div> Likes ❤️ : 5</div>
+          </div>
+          <div class="activity-icons">
+            <div> comments 💬 : 23</div>
+          </div>
+          <div class="activity-icons">
+            <div> share 📲 </div>
+          </div>
+          <div class="post-profile">
+            support me 😊 
+          </div>
+        </div>
+      </div>
+      <div class="pub-container">
+        <div class="head">
+          <div class="user-profile">
+            <img src="/Facechat/humans/georgie.jpg" alt="/Facechat/humans/immanuel.JPG">
+            <div>
+              <p>Yellow Dodge car </p>
+              <span>03/06/2021, 12:34</span>
+            </div>
+          </div>
+         
+        </div>
+        <p class="post-text">Hi guys, let me show u my new car, it is the best btw. </p>
+        <img class="pub-container-image" src="/Facechat/dodge/yellowchallenger.jpg">
+       <div class="post-row">
+          <div class="activity-icons">
+            <div> Likes ❤️ : 5</div>
+          </div>
+          <div class="activity-icons">
+            <div> comments 💬 : 23</div>
+          </div>
+          <div class="activity-icons">
+            <div> share 📲 </div>
+          </div>
+          <div class="post-profile">
+            support me 😊 
+          </div>
+        </div>
+      </div>
+      <div class="pub-container">
+        <!---ce que je vais faire ici c'est que je vais créer une espece de  menu-->
+        
+        <div class="head">
+          <div class="user-profile">
+            <img src="/Facechat/humans/victor.jpg" alt="/Facechat/humans/victor.jpg">
+            <div>
+              <p>Bright Yellow Dodge</p>
+              <span>31/07/2023, 14:09</span>
+            </div>
+          </div>
+          <div class="more-2">
+            ...
+            <ul class="more-content-1">
+              <li>Like.</li>
+              <hr>
+              <li>Open the profile.</li>
+              <hr>
+              <li>Share.</li>
+            </ul> 
+          </div>
+        </div>
+        <p class="post-text">I dont have anything to say , just look at this.</p>
+        <img class="pub-container-image" src="/Facechat/dodge/brightyellow.jpg">
+        <div class="post-row">
+          <div class="activity-icons">
+            <div> Likes ❤️ : 5</div>
+          </div>
+          <div class="activity-icons">
+            <div> comments 💬 : 23</div>
+          </div>
+          <div class="activity-icons">
+            <div> share 📲 </div>
+          </div>
+          <div class="post-profile">
+            support me 😊 
+          </div>
+        </div>
+      </div>
+      <div class="pub-container">
+        <div class="head">
+          <div class="user-profile">
+            <img src="/Facechat/humans/robot.jpg" alt="/Facechat/humans/robot.jpg">
+            <div>
+              <p>Black Dodge car  <span class="official">✓</span></p>
+              <span>15/07/2022, 16:55</span>
+            </div>
+          </div>
+          <div class="more-3">
+            ...
+            <ul class="more-content-1">
+              <li>Like.</li>
+              <hr>
+              <li>Open the profile.</li>
+              <hr>
+              <li>Share.</li>
+            </ul> 
+          </div>
+        </div>
+        <p class="post-text">I am just a chill guy who like cars</p>
+        <img class="pub-container-image" src="/Facechat/dodge/blackchallenger.jpg">
+        <div class="post-row">
+          <div class="activity-icons">
+            <div> Likes ❤️ : 5</div>
+          </div>
+          <div class="activity-icons">
+            <div> comments 💬 : 23</div>
+          </div>
+          <div class="activity-icons">
+            <div> share 📲 </div>
+          </div>
+          <div class="post-profile">
+            support me 😊 
+          </div>
+        </div>
+      </div>
+      <div class="more-btn-load">
+        <button type="button" class="more-btn">Voir plus</button>
+      </div>
+    </div>
+    <!-- Voici la partie droite(plus petite )-->
+    <div class="container">
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+  }
+/* voici le purchase et quelque partie de calculation en js */
+  .emma {
+    position: sticky;
+    top: 0;
+    height: 120vh;
+    width: 250px;
+    float: right;
+    background: #ffffff;
+    border-left: 1px solid #ddd;
+    box-shadow: -4px 0 12px rgba(0, 0, 0, 0.1);
+    padding: 12px;
+    box-sizing: border-box;
+  }
+
+  /* PURCHASE */
+  .purchase {
+    margin-bottom: 10px;
+  }
+
+  .purchase h2 {
+    font-size: 13px;
+    margin-bottom: 6px;
+  }
+
+  .purchase select,
+  .purchase input {
+    width: 100%;
+    padding: 5px;
+    font-size: 11px;
+    margin: 3px 0;
+  }
+
+  .purchase button {
+    width: 100%;
+    padding: 6px;
+    font-size: 11px;
+    background: #4e73df;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+
+  /* BASKET */
+  .basket {
+    border-top: 1px solid #ddd;
+    padding-top: 8px;
+    font-size: 11px;
+  }
+
+  .basket h1 {
+    font-size: 12px;
+    text-align: center;
+    margin-bottom: 4px;
+  }
+
+  .basket label {
+    display: block;
+    font-size: 11px;
+  }
+
+  .basket input,
+  .basket select {
+    width: 100%;
+    padding: 4px;
+    font-size: 11px;
+    margin-top: 3px;
+  }
+
+  .basket p {
+    margin: 6px 0;
+  }
+
+  .basket button {
+    width: 48%;
+    padding: 5px;
+    font-size: 10px;
+    margin-top: 6px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+
+  .basket button:first-of-type {
+    background: #dc3545;
+    color: white;
+  }
+
+  .basket button:last-of-type {
+    background: #1cc88a;
+    color: white;
+  }
+</style>
+
+
+  <!-- Lt CAR PURCHASE -->
+   <div class="emma">
+  <div class="purchase">
+    <h2>Car Purchase</h2>
+
+    Car:
+    <select id="carSelect" onchange="setPrice()">
+      <option value="">Select a car</option>
+      <option value="20000">Red Dogde car</option>
+      <option value="25000">Yellow Dogde car</option>
+      <option value="30000">Bright yellow Dogde car</option>
+      <option value="35000">Black challenger car</option>
+      <option value="40000">Random gift</option>
+    </select>
+    Price:
+    <input type="text" id="price" readonly>
+
+    <button type="button" onclick="addToBasket()">Add to Basket</button>
+  </div>
+
+  <!-- RIight side of the : BASKET -->
+  <div class="basket">
+    <h1>BASKET</h1>
+    <hr>
+    <div class="payementm">
+    <p><strong>Choose your payment method</strong></p>
+    <label><input type="radio" name="payment"> Visa  <img src="/Facechat/svgs/brands/cc-visa.svg" alt="visa" width="18px"></label>
+    <label><input type="radio" name="payment"> MasterCard<img src="/Facechat/svgs/brands/cc-mastercard.svg" alt="visa" width="18px"></label>
+    <br><br>
+  </div>
+    Name on the Card:<br>
+    <input type="text" placeholder="Card holder name">
+
+    <br><br>
+
+    Expire Date:<br>
+    <select>
+      <option>01</option><option>02</option><option>03</option>
+      <option>04</option><option>05</option><option>06</option>
+      <option>07</option><option>08</option><option>09</option>
+      <option>10</option><option>11</option><option>12</option>
+    </select>
+
+    <select>
+      <option>2025</option>
+      <option>2026</option>
+      <option>2027</option>
+      <option>2028</option>
+    </select>
+
+    <br><br>
+
+    CVV:<br>
+    <input type="password" maxlength="3" placeholder="123">
+
+    <br><br>
+
+    <p>
+      Items: <strong id="items">0</strong><br>
+      Total: <strong>$<span id="total">0.00</span></strong>
+    </p>
+
+    <button onclick="clearBasket()">Empty Cart</button>
+    <button>Checkout</button>
+  </div>
+  </div>
+
+</div>
+
+<script>
+  let items = 0;
+  let total = 0;
+
+  function setPrice() {
+    const select = document.getElementById("carSelect");
+    document.getElementById("price").value = select.value;
+  }
+
+  function addToBasket() {
+    const price = Number(document.getElementById("price").value);
+    if (!price) return;
+
+    items++;
+    total += price;
+
+    document.getElementById("items").textContent = items;
+    document.getElementById("total").textContent = total.toFixed(2);
+  }
+
+  function clearBasket() {
+    items = 0;
+    total = 0;
+    document.getElementById("items").textContent = 0;
+    document.getElementById("total").textContent = "0.00";
+  }
+</script>
+
+  </div>
+  <footer class="footer">
+    <p>Copyright @Delta_Projects 2022 </p>
+  </footer>
+  <script src="main.js"></script>
+  <script src="modes.js"></script>
+</body>
+</html>
